@@ -50,8 +50,8 @@ profile = {
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yunLin0&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
-  <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=yunLin0&show_icons=true&theme=buefy&hide_border=true&include_all_commits=true&rank_icon=github" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yunLin0&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=yunLin0&show_icons=true&theme=buefy&hide_border=true&rank_icon=github" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yunLin0&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
