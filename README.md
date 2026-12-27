@@ -49,19 +49,9 @@ profile = {
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yunLin0&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=yunLin0&show_icons=true&theme=buefy&hide_border=true&rank_icon=github" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yunLin0&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-  <img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yunLin0&layout=compact&theme=buefy&hide_border=true&langs_count=6" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=yunLin0&theme=tokyonight&hide_border=true" />
-  <img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com?user=yunLin0&theme=buefy&hide_border=true" />
-</picture>
+[![Repositories](https://img.shields.io/badge/Repositories-yunLin0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yunLin0?tab=repositories)
+[![Followers](https://img.shields.io/badge/Followers-GitHub-0969DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yunLin0?tab=followers)
+[![Contributions](https://img.shields.io/badge/Contributions-Profile-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yunLin0)
 
 </div>
 
